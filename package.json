@@ -1,0 +1,13 @@
+{
+  "name": "ticket-booking-cucumber",
+  "version": "1.0.0",
+  "description": "BDD tests for cinema ticket booking with Cucumber and Puppeteer",
+  "scripts": {
+    "test": "cucumber-js"
+  },
+  "license": "ISC",
+  "dependencies": {
+    "@cucumber/cucumber": "^10.9.0",
+    "puppeteer": "^13.3.2"
+  }
+}
